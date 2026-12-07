@@ -1,0 +1,2 @@
+# The Windows port is a secondary C# app; GitHub should label the repo by the Mac app.
+windows/** linguist-detectable=false
